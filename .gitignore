@@ -1,0 +1,6 @@
+*.o
+/TermProject/main
+/run/
+output.txt
+out*.png
+output.mp4

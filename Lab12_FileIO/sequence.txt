@@ -1,0 +1,4 @@
+fib 4 1
+geo 4 2
+ar 4 2
+end
